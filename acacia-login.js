@@ -63,7 +63,7 @@
       catch (err) { return show($('siError'), err.code === 'blocked' ? err.message : 'Could not reach Acacia. Check your internet connection and try again.'); }
       if (!u) return show($('siError'), 'That email and password combination was not found.');
       var gm = await cloudStart(u); if (gm) return show($('siError'), gm);
-      localStorage.setItem(KEY, JSON.stringify({ email: u.email, name: u.name, companyId: u.companyId, companyName: u.company })); location.reload();
+      localStorage.setItem(KEY, JSON.stringify({ email: u.email, name: u.name, companyId: u.companyId, companyName: u.company, role: u.role || '' })); location.reload();
     };
     $('aclSu').onsubmit = async function (e) {
       e.preventDefault(); $('suError').hidden = true;
@@ -75,7 +75,7 @@
       catch (err) { return show($('suError'), err.code === 'exists' ? 'This company already has an account with that email - use Sign In instead.' : (err.code === 'offline' ? 'Could not reach Acacia. Check your internet connection and try again.' : (err.message || 'Could not create the account.'))); }
       if (r.blocked) return show($('suError'), 'Account created. ' + r.blocked);
       await cloudStart({ companyId: r.companyId, email: email, role: 'Administrator' });
-      localStorage.setItem(KEY, JSON.stringify({ email: email, name: name, companyId: r.companyId, companyName: company })); location.reload();
+      localStorage.setItem(KEY, JSON.stringify({ email: email, name: name, companyId: r.companyId, companyName: company, role: 'Administrator' })); location.reload();
     };
   }
   function landing() {
