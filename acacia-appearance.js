@@ -22,39 +22,40 @@
     ["#4c1d95", "#F1E9FF"], ["#7f1d1d", "#FFEDED"], ["#374151", "#F3F4F6"], ["#ffffff", "#0e2b29"]
   ];
   var FONTS = [
-    ["Default", [["", "Site default"]]],
-    ["Sans-serif (web fonts)", [
-      ["'Inter', system-ui, sans-serif", "Inter"], ["'Roboto', system-ui, sans-serif", "Roboto"], ["'Open Sans', system-ui, sans-serif", "Open Sans"],
-      ["'Lato', system-ui, sans-serif", "Lato"], ["'Poppins', system-ui, sans-serif", "Poppins"], ["'Montserrat', system-ui, sans-serif", "Montserrat"],
-      ["'Nunito', system-ui, sans-serif", "Nunito"], ["'Source Sans 3', system-ui, sans-serif", "Source Sans Pro"], ["'Raleway', system-ui, sans-serif", "Raleway"],
-      ["'Work Sans', system-ui, sans-serif", "Work Sans"], ["'Rubik', system-ui, sans-serif", "Rubik"], ["'Mulish', system-ui, sans-serif", "Mulish"],
-      ["'Quicksand', system-ui, sans-serif", "Quicksand"], ["'Karla', system-ui, sans-serif", "Karla"], ["'DM Sans', system-ui, sans-serif", "DM Sans"],
-      ["'Manrope', system-ui, sans-serif", "Manrope"], ["'Josefin Sans', system-ui, sans-serif", "Josefin Sans"], ["'Oswald', system-ui, sans-serif", "Oswald"],
-      ["'PT Sans', system-ui, sans-serif", "PT Sans"], ["'Ubuntu', system-ui, sans-serif", "Ubuntu"], ["'Fira Sans', system-ui, sans-serif", "Fira Sans"],
-      ["'Noto Sans', system-ui, sans-serif", "Noto Sans"], ["'Space Grotesk', system-ui, sans-serif", "Space Grotesk"], ["'Barlow', system-ui, sans-serif", "Barlow"],
-      ["'Cabin', system-ui, sans-serif", "Cabin"]]],
-    ["Serif (web fonts)", [
-      ["'Merriweather', Georgia, serif", "Merriweather"], ["'Playfair Display', Georgia, serif", "Playfair Display"], ["'Crimson Text', Georgia, serif", "Crimson Text"],
-      ["'Lora', Georgia, serif", "Lora"], ["'EB Garamond', Georgia, serif", "EB Garamond"], ["'Libre Baskerville', Georgia, serif", "Libre Baskerville"],
-      ["'PT Serif', Georgia, serif", "PT Serif"]]],
-    ["Monospace (web fonts)", [
-      ["'Roboto Mono', ui-monospace, 'Courier New', monospace", "Roboto Mono"], ["'JetBrains Mono', monospace", "JetBrains Mono"],
-      ["'Fira Code', monospace", "Fira Code"], ["'Source Code Pro', monospace", "Source Code Pro"]]],
-    ["System fonts", [
-      ["Cambria, 'Hoefler Text', 'Liberation Serif', Georgia, serif", "Cambria"], ["Georgia, 'Times New Roman', serif", "Georgia"], ["'Times New Roman', Times, serif", "Times New Roman"],
-      ["'Palatino Linotype', Palatino, serif", "Palatino"], ["Garamond, serif", "Garamond"], ["Arial, Helvetica, sans-serif", "Arial"],
-      ["Verdana, Geneva, sans-serif", "Verdana"], ["Tahoma, Geneva, sans-serif", "Tahoma"], ["'Trebuchet MS', sans-serif", "Trebuchet MS"],
-      ["'Segoe UI', Roboto, sans-serif", "Segoe UI"], ["Calibri, Candara, sans-serif", "Calibri"], ["system-ui, -apple-system, sans-serif", "System default"],
-      ["'Courier New', ui-monospace, monospace", "Courier New"]]]
+    ["", [["", "Site default"]]],
+    ["A", [["'Aptos', sans-serif", "Aptos"], ["'Arial', sans-serif", "Arial"], ["'Arial Black', sans-serif", "Arial Black"]]],
+    ["B", [["'Bahnschrift', sans-serif", "Bahnschrift"], ["'Baskerville', serif", "Baskerville"], ["'Book Antiqua', serif", "Book Antiqua"]]],
+    ["C", [["'Calibri', sans-serif", "Calibri"], ["'Cambria', serif", "Cambria"], ["'Century Gothic', sans-serif", "Century Gothic"]]],
+    ["D", [["'Dubai', sans-serif", "Dubai"]]],
+    ["E", [["'Ebrima', sans-serif", "Ebrima"], ["'Elephant', serif", "Elephant"], ["'Engravers MT', serif", "Engravers MT"]]],
+    ["F", [["'Forte', cursive", "Forte"], ["'Franklin Gothic', sans-serif", "Franklin Gothic"], ["'Freestyle Script', cursive", "Freestyle Script"]]],
+    ["G", [["'Garamond', serif", "Garamond"], ["'Georgia', serif", "Georgia"], ["'Gill Sans MT', sans-serif", "Gill Sans MT"]]],
+    ["H", [["'Haettenschweiler', sans-serif", "Haettenschweiler"], ["'Helvetica', sans-serif", "Helvetica"], ["'High Tower Text', serif", "High Tower Text"]]],
+    ["I", [["'Impact', sans-serif", "Impact"], ["'Ink Free', cursive", "Ink Free"], ["'Inter', sans-serif", "Inter"]]],
+    ["J", [["'Javanese Text', sans-serif", "Javanese Text"], ["'Jokerman', cursive", "Jokerman"], ["'Juice ITC', cursive", "Juice ITC"]]],
+    ["K", [["'Kristen ITC', cursive", "Kristen ITC"], ["'Kunstler Script', cursive", "Kunstler Script"]]],
+    ["L", [["'Lato', sans-serif", "Lato"], ["'Lucida Console', monospace", "Lucida Console"], ["'Lucida Sans', sans-serif", "Lucida Sans"]]],
+    ["M", [["'Merriweather', serif", "Merriweather"], ["'Microsoft Sans Serif', sans-serif", "Microsoft Sans Serif"], ["'Montserrat', sans-serif", "Montserrat"]]],
+    ["N", [["'Noto Sans', sans-serif", "Noto Sans"], ["'Noto Serif', serif", "Noto Serif"], ["'Nunito', sans-serif", "Nunito"]]],
+    ["O", [["'OCR A Extended', monospace", "OCR A Extended"], ["'Old English Text MT', serif", "Old English Text MT"], ["'Open Sans', sans-serif", "Open Sans"]]],
+    ["P", [["'Palatino Linotype', serif", "Palatino Linotype"], ["'Playfair Display', serif", "Playfair Display"], ["'Poppins', sans-serif", "Poppins"]]],
+    ["Q", [["'Quicksand', sans-serif", "Quicksand"]]],
+    ["R", [["'Roboto', sans-serif", "Roboto"], ["'Roboto Mono', monospace", "Roboto Mono"], ["'Rockwell', serif", "Rockwell"]]],
+    ["S", [["'Segoe UI', sans-serif", "Segoe UI"], ["'Sitka', serif", "Sitka"], ["'Stencil', sans-serif", "Stencil"]]],
+    ["T", [["'Tahoma', sans-serif", "Tahoma"], ["'Times New Roman', serif", "Times New Roman"], ["'Trebuchet MS', sans-serif", "Trebuchet MS"]]],
+    ["V", [["'Verdana', sans-serif", "Verdana"], ["'Viner Hand ITC', cursive", "Viner Hand ITC"], ["'Vivaldi', cursive", "Vivaldi"]]],
+    ["W", [["'Wide Latin', serif", "Wide Latin"], ["'Wingdings', sans-serif", "Wingdings"]]],
+    ["Y", [["'Yu Gothic', sans-serif", "Yu Gothic"]]]
   ];
   var SIZES = [["", "Site default"], ["0.7rem", "Extra small"], ["0.8rem", "Small"], ["1rem", "Large"], ["1.125rem", "Extra large"], ["1.25rem", "Huge"]];
-  var WEBFONT_URL = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Open+Sans:wght@400;600;700&family=Lato:wght@400;700&family=Poppins:wght@400;500;600&family=Montserrat:wght@400;500;600&family=Nunito:wght@400;600;700&family=Source+Sans+3:wght@400;600&family=Raleway:wght@400;500;600&family=Work+Sans:wght@400;500;600&family=Rubik:wght@400;500;600&family=Mulish:wght@400;600;700&family=Quicksand:wght@400;500;600&family=Karla:wght@400;500;700&family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;500;700&family=Josefin+Sans:wght@400;600&family=Oswald:wght@400;500&family=PT+Sans:wght@400;700&family=Ubuntu:wght@400;500;700&family=Fira+Sans:wght@400;500;600&family=Noto+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Barlow:wght@400;500;600&family=Cabin:wght@400;500;600&family=Merriweather:wght@400;700&family=Playfair+Display:wght@400;600&family=Crimson+Text:wght@400;600&family=Lora:wght@400;600&family=EB+Garamond:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=PT+Serif:wght@400;700&family=Roboto+Mono:wght@400;500&family=JetBrains+Mono:wght@400;600&family=Fira+Code:wght@400;500&family=Source+Code+Pro:wght@400;600&display=swap";
+  var WEBFONT_URL = "https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lato:wght@400;700&family=Merriweather:wght@400;700&family=Montserrat:wght@400;700&family=Noto+Sans:wght@400;700&family=Noto+Serif:wght@400;700&family=Nunito:wght@400;700&family=Open+Sans:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@400;700&family=Quicksand:wght@400;700&family=Roboto:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap";
+  var WEB_FONTS = /^'(Inter|Lato|Merriweather|Montserrat|Noto Sans|Noto Serif|Nunito|Open Sans|Playfair Display|Poppins|Quicksand|Roboto|Roboto Mono)'/;
 
   function get() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
   function save(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} }
 
   function loadWebFont(font) {
-    if (!font || /^(Georgia|'Times|'Palatino|Garamond|Cambria|Arial|Verdana|Tahoma|'Trebuchet|'Segoe|Calibri|system-ui|'Courier)/.test(font)) return;
+    if (!font || !WEB_FONTS.test(font)) return;
     if (document.getElementById("acap-fonts")) return;
     var l = document.createElement("link");
     l.id = "acap-fonts"; l.rel = "stylesheet"; l.href = WEBFONT_URL;
@@ -83,6 +84,8 @@
       /* background changed but text left alone: keep a readable default */
     }
     if (a.font) out.push("body,body *:not(i):not(.fa):not(svg):not(svg *){font-family:" + a.font + " !important;}");
+    /* symbol font: keep this card readable so the choice can be undone */
+    if (/Wingdings/.test(a.font || "")) out.push("body .acap-card,body .acap-card *{font-family:Arial,sans-serif !important;}");
     if (a.fs) {
       out.push("body p,body td,body th,body li,body label,body input,body select,body textarea,body button,body a,body small," + SB + " *:not(svg):not(svg *)," + RB.split(",").map(function (x) { return x.trim() + " *:not(svg):not(svg *)"; }).join(",") + "{font-size:" + a.fs + " !important;}");
     }
@@ -90,6 +93,8 @@
   }
   function apply() {
     var a = get();
+    var offered = FONTS.some(function (g) { return g[1].some(function (o) { return o[0] === a.font; }); });
+    if (a.font && !offered) { delete a.font; save(a); }
     var st = document.getElementById("acap-style");
     if (!st) { st = document.createElement("style"); st.id = "acap-style"; (document.head || document.documentElement).appendChild(st); }
     st.textContent = css(a);
@@ -137,7 +142,8 @@
   }
   function cardHTML() {
     var fonts = FONTS.map(function (g) {
-      return '<optgroup label="' + g[0] + '">' + g[1].map(function (o) { return '<option value="' + esc(o[0]) + '">' + o[1] + "</option>"; }).join("") + "</optgroup>";
+      var opts = g[1].map(function (o) { return '<option value="' + esc(o[0]) + '" style="font-family:' + esc(o[0]) + '">' + o[1] + "</option>"; }).join("");
+      return g[0] ? '<optgroup label="' + g[0] + '">' + opts + "</optgroup>" : opts;
     }).join("");
     var sizes = SIZES.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + "</option>"; }).join("");
     var sw = PRESETS.map(function (p, i) { return '<button type="button" class="acap-sw" data-acap-preset="' + i + '" title="' + p[0] + '" style="background:' + p[0] + '"></button>'; }).join("");
