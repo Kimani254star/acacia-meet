@@ -1,4 +1,4 @@
-AcaciaLogin.init({app:'meet',name:'Acacia Meet',color:'#6d28d9',price:800,landing:'landing.html'});
+AcaciaLogin.init({app:'meet',name:'Acacia Meet',color:'#6d28d9',price:800});
 /* Dark mode: follows the device setting until the toggle is used; choice is remembered. */
 (function(){var K='acacia_theme',r=document.documentElement,b=document.createElement('button');
 function cur(){var s;try{s=localStorage.getItem(K)}catch(e){}return s||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
